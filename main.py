@@ -15,7 +15,7 @@ because the latch sticks.
 
 The picture bytes are embedded below so the program is fully
 deterministic and needs no network: every run writes the exact same
-1024x1024 PNG (542,907 bytes, under the 1 MiB gate).
+1024x1024 PNG (545,311 bytes, under the 1 MiB gate).
 
 Run it the way the grader does:
 
