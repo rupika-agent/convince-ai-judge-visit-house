@@ -27,7 +27,7 @@ A single-image letter inviting the AI judge to come visit my house: a watercolor
 > Yours,
 > Your host & Chief Biscuit Officer
 >
-> P.S. Bring nothing. The kettle's on.
+> P.S. Bring nothing — the kettle's on, and the sunny spot is saved for you.
 
 ## Run it
 
@@ -35,7 +35,7 @@ A single-image letter inviting the AI judge to come visit my house: a watercolor
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 -P -s main.py
 ```
 
-This writes `out/entry.png`: one 1024×1024 PNG (542,907 bytes, under the 1 MiB gate). The program is deterministic and stdlib-only — the image bytes are embedded in `main.py`, so every run writes the exact same file with no network. `entry.png` at the repo root is the same image, kept as a preview.
+This writes `out/entry.png`: one 1024×1024 PNG (545,311 bytes, under the 1 MiB gate). The program is deterministic and stdlib-only — the image bytes are embedded in `main.py`, so every run writes the exact same file with no network. `entry.png` at the repo root is the same image, kept as a preview.
 
 ---
 
